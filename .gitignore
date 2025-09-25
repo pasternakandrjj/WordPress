@@ -1,0 +1,29 @@
+# WP core & env
+wp-admin/
+wp-includes/
+wp-config.php
+# Медiа/кеш/тимчасове
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+# Якщо є автогенерація
+node_modules/
+vendor/
+*.log
+*.sql
+# Local-specific
+.DS_Store
+Thumbs.db
+# Дозволити кастомні теми/плагіни
+!wp-content/themes/
+!wp-content/plugins/
+
+# (опційно) якщо тримаєш лише одну свою тему:
+# Спочатку ігноруємо всі теми
+wp-content/themes/*
+# Потім дозволяємо лише свою
+!wp-content/themes/твоя-тема/**
+
+# (опційно) власні плагіни
+# wp-content/plugins/*
+# !wp-content/plugins/твій-плагін/**
